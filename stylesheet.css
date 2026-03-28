@@ -1,0 +1,63 @@
+/* Requirement: Use a CSS selector to apply style(s) to at least one HTML tag */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fdf8f5;
+    color: #333333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* Requirement: Style the id */
+#recipe-header {
+    background-color: #8b5a2b;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* Requirement: Style the class */
+/* Requirement: Change at least two box model properties (changing margin, padding, and border here) */
+.recipe-section {
+    background-color: #ffffff;
+    
+    /* Box model property 1: margin */
+    margin: 20px auto;
+    
+    /* Box model property 2: padding */
+    padding: 25px;
+    
+    /* Box model property 3: border */
+    border: 2px solid #e0d4c8;
+    
+    border-radius: 8px;
+    max-width: 700px;
+}
+
+.recipe-section h2 {
+    color: #8b5a2b;
+    border-bottom: 1px solid #e0d4c8;
+    padding-bottom: 5px;
+}
+
+/* Image styling so it doesn't overflow the div */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+/* Link base styles */
+a {
+    color: #d2691e;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Requirement: Use a CSS selector to change the color of <a> when you hover */
+a:hover {
+    color: #5c3a18;
+    text-decoration: underline;
+}
